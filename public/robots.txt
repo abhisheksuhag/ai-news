@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://zolulu.com/sitemap.xml
